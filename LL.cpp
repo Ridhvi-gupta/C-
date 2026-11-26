@@ -43,6 +43,7 @@ struct Node {
         }
 };
 // This is how struct is defined above.
+
 int main() {
     vector<int> arr = {2, 5, 8, 7};
 
